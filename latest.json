@@ -1,12 +1,12 @@
 {
     "appName":  "Setiaware",
-    "latestVersion":  "1.0.21",
-    "releaseDate":  "2026-11-23",
-    "packageFile":  "Setiaware_Update_1.0.21.zip",
-    "packageUrl":  "https://github.com/renwebtech-indo/setiaware-updates/releases/download/v1.0.21/Setiaware_Update_1.0.21.zip",
+    "latestVersion":  "1.0.21.1",
+    "releaseDate":  "2026-11-29",
+    "packageFile":  "Setiaware_Update_1.0.21.1.zip",
+    "packageUrl":  "https://github.com/renwebtech-indo/setiaware-updates/releases/download/v1.0.21.1/Setiaware_Update_1.0.21.1.zip",
     "requiresRestart":  true,
     "overwriteConfig":  false,
     "changelog":  [
-                      "Perbaikan Status FIFO: tombol Preview \u0026 Simpan kini menghindari error evaluasi query EF Core saat memeriksa alokasi invoice revisi; validasi dan proses rekonsiliasi tetap mengikuti aturan yang ada."
+                      "Rekap Penjualan kini menghitung omzet dari invoice yang tidak dibatalkan; invoice berstatus CANCELLED tidak lagi menambah omzet, termasuk saat satu Sales Order memiliki campuran invoice aktif dan batal."
                   ]
 }
