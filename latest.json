@@ -1,12 +1,13 @@
 {
     "appName":  "Setiaware",
-    "latestVersion":  "1.0.21.1",
-    "releaseDate":  "2026-11-29",
-    "packageFile":  "Setiaware_Update_1.0.21.1.zip",
-    "packageUrl":  "https://github.com/renwebtech-indo/setiaware-updates/releases/download/v1.0.21.1/Setiaware_Update_1.0.21.1.zip",
+    "latestVersion":  "1.0.21.2",
+    "releaseDate":  "2026-12-27",
+    "packageFile":  "Setiaware_Update_1.0.21.2.zip",
+    "packageUrl":  "https://github.com/renwebtech-indo/setiaware-updates/releases/download/v1.0.21.2/Setiaware_Update_1.0.21.2.zip",
     "requiresRestart":  true,
     "overwriteConfig":  false,
     "changelog":  [
-                      "Rekap Penjualan kini menghitung omzet dari invoice yang tidak dibatalkan; invoice berstatus CANCELLED tidak lagi menambah omzet, termasuk saat satu Sales Order memiliki campuran invoice aktif dan batal."
+                      "Invoice: revisi HPP FIFO dan breakdown HPP mengikuti movement revisi; invoice hanya dapat dicetak atau diexport setelah validasi.",
+                      "Ready: beri konfirmasi saat stok sistem masih tersedia tetapi qty siap gudang kurang dari qty order."
                   ]
 }
