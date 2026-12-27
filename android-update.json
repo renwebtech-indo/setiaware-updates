@@ -1,14 +1,16 @@
-{
+﻿{
     "appName":  "Setiaware",
-    "latestVersion":  "1.0.0.8",
-    "latestVersionCode":  10008,
-    "releaseDate":  "2026-11-12",
-    "apkFile":  "Setiaware-v1.0.0.8.apk",
-    "apkUrl":  "https://github.com/renwebtech-indo/setiaware-update-apk/releases/download/v1.0.0.8/Setiaware-v1.0.0.8.apk",
-    "sha256":  "b15bfa9dc2ff023e77ed72dd60e7e847e43368c9417d7521fbec447dc4d05fa6",
+    "latestVersion":  "1.0.0.9",
+    "latestVersionCode":  10009,
+    "releaseDate":  "2026-12-27",
+    "apkFile":  "Setiaware-v1.0.0.9.apk",
+    "apkUrl":  "https://github.com/renwebtech-indo/setiaware-update-apk/releases/download/v1.0.0.9/Setiaware-v1.0.0.9.apk",
+    "sha256":  "b0623a81b58ffbcd07986c26b9c249ae72ba2f6451e378a7c6575c921c734938",
     "forceUpdate":  false,
     "minSupportedVersionCode":  10000,
     "changelog":  [
-                      "Akses download PDF katalog mengikuti hak lihat produk dari server."
+                      "Stockopname native mendukung pembuatan dokumen, input stok fisik, simpan, finalisasi, dan pembatalan.",
+                      "Form hitung Stockopname tampil sebagai halaman penuh dengan daftar scroll dan ruang aksi yang memadai saat keyboard terbuka.",
+                      "Akses Stockopname untuk superadmin tidak dibatasi permission per-role."
                   ]
 }
